@@ -34,13 +34,21 @@ commands/*  ──►  transport.request / request_dynamic / send
 ## 安装
 
 ```bash
-cd 04_代码与技术/m370_motor
+# 从 PyPI 安装（仅串口）
+pip install m370_motor
 
-# 仅串口
-pip install -e .
+# 从 PyPI 安装（串口 + CAN）
+pip install 'm370_motor[can]'
+```
 
-# 串口 + CAN + 测试依赖
-pip install -e ".[can,dev]"
+PyPI：https://pypi.org/project/m370-motor/
+
+源码 / 可编辑安装：
+
+```bash
+cd m370_motor
+pip install -e .             # 仅串口
+pip install -e ".[can,dev]"  # 串口 + CAN + 测试依赖
 ```
 
 ## 快速开始（串口双机共享总线）
